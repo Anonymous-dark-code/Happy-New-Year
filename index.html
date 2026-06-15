@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Islamic New Year 1447 AH</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Cinzel:wght@400;600;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="aurora"></div>
+
+<!-- Crescent Moon -->
+<div class="crescent-wrap">
+  <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="gf" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="7" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%"  stop-color="rgba(201,168,76,0.25)"/>
+        <stop offset="100%" stop-color="transparent"/>
+      </radialGradient>
+      <linearGradient id="cg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%"   stop-color="#f0d882"/>
+        <stop offset="100%" stop-color="#9a6e20"/>
+      </linearGradient>
+    </defs>
+    <circle cx="100" cy="100" r="90" fill="url(#moonGlow)"/>
+    <path d="M128,38 A62,62 0 1,0 128,152 A46,46 0 1,1 128,38 Z"
+          fill="url(#cg)" filter="url(#gf)"/>
+    <polygon points="148,68 152,80 164,80 155,87 158,99 148,92 138,99 141,87 132,80 144,80"
+             fill="#fff8d0" opacity="0.95" filter="url(#gf)"/>
+  </svg>
+</div>
+
+<div class="page">
+  <div class="geo-frame">
+    <div class="c c-tl"></div>
+    <div class="c c-tr"></div>
+    <div class="c c-bl"></div>
+    <div class="c c-br"></div>
+
+    <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+
+    <div class="divider">
+      <div class="div-line"></div>
+      <div class="div-diamond"></div>
+      <div class="div-line r"></div>
+    </div>
+
+    <div class="headline-en">Happy Islamic New Year</div>
+    <div class="year-badge">1 Muharram &nbsp;·&nbsp; 1447 AH &nbsp;·&nbsp; Year of Renewal</div>
+
+    <div class="headline-ar">عام هجري جديد سعيد</div>
+
+    <!-- Animated SVG Lanterns -->
+    <div class="lanterns">
+      <!-- Lantern 1 – Gold -->
+      <div class="lantern-wrap">
+        <div class="lantern-string"></div>
+        <svg width="38" height="60" viewBox="0 0 38 60" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="lg1" cx="50%" cy="40%" r="55%">
+              <stop offset="0%" stop-color="#fff4a0">
+                <animate attributeName="stop-color" values="#fff4a0;#ffd84d;#fff4a0" dur="2s" repeatCount="indefinite"/>
+              </stop>
+              <stop offset="100%" stop-color="#c9682a"/>
+            </radialGradient>
+            <filter id="lf1">
+              <feGaussianBlur stdDeviation="2" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <rect x="8" y="4" width="22" height="4" rx="2" fill="#c9a84c"/>
+          <ellipse cx="19" cy="32" rx="14" ry="22" fill="url(#lg1)" filter="url(#lf1)"/>
+          <ellipse cx="19" cy="32" rx="14" ry="22" fill="none" stroke="#c9a84c" stroke-width="1.2" opacity="0.7"/>
+          <line x1="12" y1="12" x2="12" y2="52" stroke="rgba(201,168,76,0.3)" stroke-width="0.8"/>
+          <line x1="19" y1="10" x2="19" y2="54" stroke="rgba(201,168,76,0.3)" stroke-width="0.8"/>
+          <line x1="26" y1="12" x2="26" y2="52" stroke="rgba(201,168,76,0.3)" stroke-width="0.8"/>
+          <ellipse cx="19" cy="54" rx="5" ry="3" fill="#c9a84c" opacity="0.8"/>
+          <line x1="19" y1="57" x2="17" y2="62" stroke="#c9a84c" stroke-width="1"/>
+          <line x1="19" y1="57" x2="21" y2="62" stroke="#c9a84c" stroke-width="1"/>
+        </svg>
+      </div>
+      <!-- Lantern 2 – Teal -->
+      <div class="lantern-wrap">
+        <div class="lantern-string"></div>
+        <svg width="46" height="72" viewBox="0 0 46 72" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="lg2" cx="50%" cy="40%" r="55%">
+              <stop offset="0%" stop-color="#a0ffe0">
+                <animate attributeName="stop-color" values="#a0ffe0;#40c0a0;#a0ffe0" dur="2.5s" repeatCount="indefinite"/>
+              </stop>
+              <stop offset="100%" stop-color="#0a4040"/>
+            </radialGradient>
+            <filter id="lf2">
+              <feGaussianBlur stdDeviation="2.5" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <rect x="10" y="4" width="26" height="5" rx="2.5" fill="#c9a84c"/>
+          <ellipse cx="23" cy="38" rx="17" ry="26" fill="url(#lg2)" filter="url(#lf2)"/>
+          <ellipse cx="23" cy="38" rx="17" ry="26" fill="none" stroke="#4fc0a0" stroke-width="1.3" opacity="0.6"/>
+          <line x1="14" y1="14" x2="14" y2="62" stroke="rgba(79,192,160,0.35)" stroke-width="0.9"/>
+          <line x1="23" y1="12" x2="23" y2="64" stroke="rgba(79,192,160,0.35)" stroke-width="0.9"/>
+          <line x1="32" y1="14" x2="32" y2="62" stroke="rgba(79,192,160,0.35)" stroke-width="0.9"/>
+          <ellipse cx="23" cy="64" rx="6" ry="3.5" fill="#4fc0a0" opacity="0.7"/>
+          <line x1="23" y1="67" x2="20" y2="74" stroke="#4fc0a0" stroke-width="1"/>
+          <line x1="23" y1="67" x2="26" y2="74" stroke="#4fc0a0" stroke-width="1"/>
+        </svg>
+      </div>
+      <!-- Lantern 3 – Amber -->
+      <div class="lantern-wrap">
+        <div class="lantern-string"></div>
+        <svg width="38" height="60" viewBox="0 0 38 60" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="lg3" cx="50%" cy="40%" r="55%">
+              <stop offset="0%" stop-color="#ffe0a0">
+                <animate attributeName="stop-color" values="#ffe0a0;#ffb040;#ffe0a0" dur="1.8s" repeatCount="indefinite"/>
+              </stop>
+              <stop offset="100%" stop-color="#8b3a0a"/>
+            </radialGradient>
+            <filter id="lf3">
+              <feGaussianBlur stdDeviation="2" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <rect x="8" y="4" width="22" height="4" rx="2" fill="#c9a84c"/>
+          <ellipse cx="19" cy="32" rx="14" ry="22" fill="url(#lg3)" filter="url(#lf3)"/>
+          <ellipse cx="19" cy="32" rx="14" ry="22" fill="none" stroke="#e08040" stroke-width="1.2" opacity="0.6"/>
+          <line x1="12" y1="12" x2="12" y2="52" stroke="rgba(224,128,64,0.3)" stroke-width="0.8"/>
+          <line x1="19" y1="10" x2="19" y2="54" stroke="rgba(224,128,64,0.3)" stroke-width="0.8"/>
+          <line x1="26" y1="12" x2="26" y2="52" stroke="rgba(224,128,64,0.3)" stroke-width="0.8"/>
+          <ellipse cx="19" cy="54" rx="5" ry="3" fill="#e08040" opacity="0.8"/>
+          <line x1="19" y1="57" x2="17" y2="62" stroke="#e08040" stroke-width="1"/>
+          <line x1="19" y1="57" x2="21" y2="62" stroke="#e08040" stroke-width="1"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Professional Letter -->
+    <div class="letter-wrap">
+      <div class="letter-date">Muharram 1, 1447 AH &nbsp;|&nbsp; June 2026</div>
+      <div class="letter-salutation">Dear Colleagues &amp; Esteemed Team,</div>
+      <p class="letter-body">
+        As the crescent moon graces our skies and the sacred month of <strong>Muharram</strong> ushers
+        in a new Hijri year, we pause to reflect on the blessings bestowed upon us — in our work,
+        our collaboration, and our shared purpose.
+      </p>
+      <p class="letter-body">
+        The Islamic New Year is a reminder of <strong>renewal, resilience, and intention</strong>.
+        Just as the Hijra marked a turning point — a bold migration toward a greater vision — may
+        this year inspire each of us to bring our best selves to every challenge, to lead with
+        wisdom, and to build with integrity.
+      </p>
+      <p class="letter-body">
+        To our brilliant IT team: your dedication, creativity, and relentless pursuit of excellence
+        form the backbone of everything we achieve. This new year, may your systems run flawlessly,
+        your code be bug-free, and your ideas continue to push boundaries. 🌙
+      </p>
+      <p class="letter-closing">
+        May Allah bless you and your families with <strong>health, happiness, and boundless
+        success</strong> in the year ahead. May this Hijri year bring barakah to every endeavor
+        you undertake.
+      </p>
+      <div class="letter-sig">
+        <div class="sig-name">With Warm Regards &amp; Prayers</div>
+        <div class="sig-title">Your Management &amp; Leadership Team</div>
+      </div>
+    </div>
+
+    <!-- Bottom Ornament -->
+    <div class="bottom-ornament">
+      <div class="divider divider-visible">
+        <div class="div-line"></div>
+        <div class="div-diamond"></div>
+        <div class="div-line r"></div>
+      </div>
+      <div class="arabic-dua">كُلُّ عَامٍ وَأَنْتُمْ بِخَيْر</div>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
